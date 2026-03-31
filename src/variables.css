@@ -9,6 +9,8 @@
   --clr-grey500: hsl(217, 12%, 63%);
   --clr-grey900: hsl(213, 19%, 18%);
   --clr-grey950: hsl(216, 12%, 8%);
+  --clr-grey930:hsl(215, 16%, 23%);
+  --clr-grey600:hsl(210, 5%, 58%);
 
   /** Typography **/
   --font-paragraph: 15px; 
